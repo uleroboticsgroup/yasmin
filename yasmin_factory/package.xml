@@ -1,4 +1,5 @@
 <?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
 <package format="3">
   <name>yasmin_factory</name>
   <version>6.1.4</version>
@@ -7,26 +8,27 @@
   <license>Apache-2.0</license>
   <buildtool_depend>ament_cmake</buildtool_depend>
   <buildtool_depend>ament_cmake_python</buildtool_depend>
+  <build_depend>pybind11-dev</build_depend>
   <depend>ament_index_cpp</depend>
-  <depend>python3-dev</depend>
-  <depend>pluginlib</depend>
-  <depend>pybind11-dev</depend>
+  <depend condition="$ROS_DISTRO == foxy">boost</depend>
   <depend>class_loader</depend>
+  <depend>pluginlib</depend>
+  <depend>python3-dev</depend>
   <depend>rclcpp</depend>
   <depend>rclcpp_action</depend>
   <depend>rclpy</depend>
-  <depend>yasmin_msgs</depend>
+  <depend>tinyxml2_vendor</depend>
   <depend>yasmin</depend>
+  <depend>yasmin_msgs</depend>
   <depend>yasmin_ros</depend>
   <depend>yasmin_viewer</depend>
-  <depend>tinyxml2_vendor</depend>
-  <depend condition="$ROS_DISTRO == foxy">boost</depend>
   <exec_depend>python3</exec_depend>
   <exec_depend>python3-lxml</exec_depend>
+  <build_export_depend>pybind11-dev</build_export_depend>
+  <test_depend>action_msgs</test_depend>
   <test_depend>ament_cmake_gtest</test_depend>
   <test_depend>ament_cmake_pytest</test_depend>
   <test_depend>ament_index_python</test_depend>
-  <test_depend>action_msgs</test_depend>
   <export>
     <build_type>ament_cmake</build_type>
     <yasmin_plugins_manager ignore="true"/>
