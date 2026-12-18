@@ -61,10 +61,14 @@ target_link_libraries(yasmin_viewer_node PUBLIC
 
 ament_python_install_package(${PROJECT_NAME})
 
-install(TARGETS ${PROJECT_NAME} yasmin_viewer_node
+install(TARGETS ${PROJECT_NAME}
   EXPORT ${PROJECT_NAME}
   ARCHIVE DESTINATION lib
   LIBRARY DESTINATION lib
+  RUNTIME DESTINATION lib/${PROJECT_NAME}
+)
+
+install(TARGETS yasmin_viewer_node
   RUNTIME DESTINATION lib/${PROJECT_NAME}
 )
 
