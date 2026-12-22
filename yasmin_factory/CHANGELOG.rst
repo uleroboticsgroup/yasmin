@@ -2,8 +2,11 @@
 Changelog for package yasmin_factory
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-6.1.3 (2026-10-29)
+
+6.1.5 (2026-12-22)
 ------------------
+* -dev packages are not required during runtime (`#135 <https://github.com/uleroboticsgroup/yasmin/issues/135>`_)
+* Contributors: Tim Clephas
 
 6.1.4 (2026-11-14)
 ------------------
@@ -12,8 +15,10 @@ Changelog for package yasmin_factory
   * fixup! Fix factory-interpreter teardown order
   * Better fix with reproducible test
   * fixup! Better fix with reproducible test
-* new version 6.1.3
 * Contributors: Miguel Ángel González Santamarta, Tim Clephas
+
+6.1.3 (2026-10-29)
+------------------
 
 6.1.2 (2026-09-17)
 ------------------

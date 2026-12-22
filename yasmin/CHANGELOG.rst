@@ -3,8 +3,10 @@ Changelog for package yasmin
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 
-6.1.3 (2026-10-29)
+6.1.5 (2026-12-22)
 ------------------
+* -dev packages are not required during runtime (`#135 <https://github.com/uleroboticsgroup/yasmin/issues/135>`_)
+* Contributors: Tim Clephas
 
 6.1.4 (2026-11-14)
 ------------------
@@ -20,8 +22,10 @@ Changelog for package yasmin
   Reset the callback to a null handle before releasing the GIL so member destruction cannot decrement None without the lock.
   ---------
   Co-authored-by: Maik Knof <knofm@rwu.de>
-* new version 6.1.3
 * Contributors: Maik, Miguel Ángel González Santamarta
+
+6.1.3 (2026-10-29)
+------------------
 
 6.1.2 (2026-09-17)
 ------------------

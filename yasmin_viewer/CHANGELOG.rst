@@ -3,16 +3,16 @@ Changelog for package yasmin_viewer
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 
-6.1.3 (2026-10-29)
+6.1.5 (2026-12-22)
 ------------------
-* feat: adjust card layout for selected FSM in viewer
-* feat: enhance server session management and error handling in yasmin viewer
-* refactor: enhance activity propagation logic in computeActiveFlags function
-* Contributors: Miguel Ángel González Santamarta
+* Exclude yasmin_viewer_node from library target export (`#138 <https://github.com/uleroboticsgroup/yasmin/issues/138>`_)
+* Contributors: Plumezz
 
 6.1.4 (2026-11-14)
 ------------------
-* new version 6.1.3
+
+6.1.3 (2026-10-29)
+------------------
 * feat: adjust card layout for selected FSM in viewer
 * feat: enhance server session management and error handling in yasmin viewer
 * refactor: enhance activity propagation logic in computeActiveFlags function

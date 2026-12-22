@@ -3,20 +3,8 @@ Changelog for package yasmin_ros
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 
-6.1.3 (2026-10-29)
+6.1.5 (2026-12-22)
 ------------------
-* fix(yasmin_ros): prevent race condition when canceling goal before response
-  Handle cases where a cancellation request is issued after a goal is sent
-  but before the action server's goal response is received.
-  The changes introduce a `cancel_requested\_` flag to track cancellation
-  requests during the asynchronous window between sending a goal and
-  receiving its response. If a goal response arrives for a stale epoch
-  (i.e., a new goal was already sent), the stale goal handle is
-  automatically canceled to prevent it from interfering with the current
-  execution.
-  Additionally, updated the action client tests to include a scenario
-  specifically testing cancellation during the goal response delay.
-* Contributors: Miguel Ángel González Santamarta
 
 6.1.4 (2026-11-14)
 ------------------
@@ -32,7 +20,10 @@ Changelog for package yasmin_ros
   Reset the callback to a null handle before releasing the GIL so member destruction cannot decrement None without the lock.
   ---------
   Co-authored-by: Maik Knof <knofm@rwu.de>
-* new version 6.1.3
+* Contributors: Maik, Miguel Ángel González Santamarta
+
+6.1.3 (2026-10-29)
+------------------
 * fix(yasmin_ros): prevent race condition when canceling goal before response
   Handle cases where a cancellation request is issued after a goal is sent
   but before the action server's goal response is received.
@@ -44,7 +35,7 @@ Changelog for package yasmin_ros
   execution.
   Additionally, updated the action client tests to include a scenario
   specifically testing cancellation during the goal response delay.
-* Contributors: Maik, Miguel Ángel González Santamarta
+* Contributors: Miguel Ángel González Santamarta
 
 6.1.2 (2026-09-17)
 ------------------
